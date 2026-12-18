@@ -1,0 +1,10 @@
+# User services enabled on the reference machine.
+# Most of these are enabled globally by /etc/systemd/user symlinks from packages.
+# The DMS and xdg-desktop-autostart symlinks are installed from home/.config/systemd.
+dms.service
+p11-kit-server.socket
+pipewire-pulse.socket
+pipewire.socket
+wireplumber.service
+xdg-desktop-autostart.target
+xdg-user-dirs.service

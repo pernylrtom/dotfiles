@@ -1,0 +1,13 @@
+# Supplementary groups of user poly on the reference machine.
+# nopasswdlogin is required only for passwordless login via ly; remove it if
+# you do not want that (see docs/post-install.md).
+wheel
+audio
+video
+storage
+rfkill
+network
+lp
+sys
+users
+nopasswdlogin

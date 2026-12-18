@@ -1,0 +1,6 @@
+#~/bin/sh
+fuzzel  --dmenu --password \
+  --config="$HOME/.config/fuzzel/askpass.ini" \
+  --prompt="[] " \
+  --placeholder="${1:-Password}"  \
+  --lines=0 --width=40 </dev/null

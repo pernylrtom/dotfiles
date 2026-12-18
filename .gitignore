@@ -1,0 +1,25 @@
+# Secrets and private data
+.ssh/
+*.pem
+*.key
+*.token
+.env
+
+# Browser / proxy subscriptions
+**/BraveSoftware/**
+**/io.github.clash-verge-rev.clash-verge-rev/**
+
+# Runtime and caches
+.cache/
+.zsh_history
+.zcompdump*
+.local/share/Trash/
+.local/share/pki/
+.local/share/fish/
+.config/pulse/cookie
+.config/dconf/user
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store

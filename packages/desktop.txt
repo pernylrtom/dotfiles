@@ -1,0 +1,91 @@
+# Desktop packages for the CachyOS + MangoWC + DMS setup.
+# Official repositories only. AUR packages are in packages/aur.txt.
+# The installer uses `pacman -S --needed`, so already installed packages are skipped.
+
+# --- shell / prompt / terminal ---
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+zsh-completions
+zsh-history-substring-search
+zsh-theme-powerlevel10k
+oh-my-zsh-git
+cachyos-zsh-config
+starship
+alacritty
+
+# --- editor ---
+micro
+cachyos-micro-settings
+
+# --- Wayland desktop ---
+dux-shell
+fuzzel
+matugen
+swaybg
+wl-clipboard
+xwayland-satellite
+ly
+polkit-gnome
+xdg-desktop-portal
+xdg-desktop-portal-gtk
+xdg-user-dirs
+
+# --- fonts / theme ---
+ttf-firacode-nerd
+ttf-meslo-nerd
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+
+# --- file manager / thumbnails ---
+dolphin
+ffmpegthumbnailer
+poppler-glib
+libgsf
+libopenraw
+gst-libav
+gst-plugin-pipewire
+gst-plugins-bad
+gst-plugins-ugly
+gst-plugin-va
+gst-plugin-dav1d
+
+# --- audio ---
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+pavucontrol
+
+# --- network / bluetooth / firewall ---
+networkmanager
+networkmanager-openvpn
+bluez
+bluez-utils
+avahi
+ufw
+ufw-extras
+
+# --- apps / utilities ---
+btop
+fastfetch
+opencode
+meld
+git
+yay
+wget
+unzip
+unrar
+ripgrep
+rsync
+pv
+which
+man-db
+man-pages
+less
+nano
+vim
+pkgfile
+plocate
+sudo

@@ -1,0 +1,22 @@
+# System services enabled on the reference machine.
+# Units that are not installed are skipped by the installer.
+ananicy-cpp.service
+avahi-daemon.service
+avahi-daemon.socket
+bluetooth.service
+cachyos-iw-set-regdomain.path
+cachyos-rate-mirrors.timer
+clash-verge-service.service
+fstrim.timer
+limine-snapper-sync.service
+NetworkManager-dispatcher.service
+NetworkManager.service
+NetworkManager-wait-online.service
+snapper-cleanup.timer
+systemd-oomd.service
+systemd-oomd.socket
+systemd-resolved.service
+systemd-timesyncd.service
+ufw.service
+# TUI display manager on tty2 (ly). Disable this line if you start mango manually.
+ly@tty2.service

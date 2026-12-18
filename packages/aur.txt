@@ -1,0 +1,4 @@
+brave-origin-nightly-bin
+clash-verge-rev-autobuild-bin
+fetch-git
+mangowm-git
